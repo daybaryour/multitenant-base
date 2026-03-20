@@ -394,9 +394,7 @@ Then evolve when:
 # ⚡ Guiding Principle
 
 > Don’t over-engineer for scale you don’t have yet
-> Designed so you don’t have to rewrite everything later
+> Design so you don’t have to rewrite everything later
 
 ```
-
----
 
